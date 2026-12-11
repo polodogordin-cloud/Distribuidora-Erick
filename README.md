@@ -57,11 +57,12 @@ aplicadas pelo `js/main.js`.
 
 ### Fotos e vídeos (seção “Conheça a Distribuidora Erick”)
 
-A galeria está com **espaços editáveis** (blocos tracejados), porque não foi
-possível acessar o Instagram desta máquina. Para publicar o material real:
+A galeria está preenchida com **fotos ilustrativas** (geradas para demonstrar
+a página), porque não foi possível acessar o Instagram desta máquina.
+Para publicar o material real:
 
-1. Coloque os arquivos em `assets/galeria/` (ex.: `foto-1.jpg`).
-2. Substitua um bloco `<div class="galeria__vazio">…</div>` por:
+1. Coloque os arquivos reais em `assets/` (ex.: `assets/galeria/foto-1.jpg`).
+2. Troque o `src` da imagem correspondente em `index.html` e atualize o `alt`:
 
    ```html
    <img src="assets/galeria/foto-1.jpg" alt="Descrição da foto" loading="lazy">
@@ -69,6 +70,7 @@ possível acessar o Instagram desta máquina. Para publicar o material real:
 
 3. Para Reels/vídeos, cole o embed oficial do Instagram
    (`blockquote.instagram-media`) — ele **não inicia com som** automaticamente.
+   O card “Vídeos e Reels” já linka para o perfil oficial.
 
 As instruções também estão comentadas no próprio `index.html`.
 Não substitua por imagens de outras empresas.

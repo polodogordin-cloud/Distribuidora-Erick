@@ -194,34 +194,48 @@
 
         <!--
           ESPAÇO EDITÁVEL — GALERIA
-          Para publicar conteúdo real do Instagram:
-          1) Fotos: substitua um dos blocos abaixo por <img src="assets/galeria/foto-1.jpg" alt="...">
+          As fotos abaixo são ILUSTRATIVAS, criadas para demonstrar a página.
+          Para publicar o material real da Distribuidora Erick:
+          1) Fotos: troque o src das imagens por fotos reais (ex.: assets/galeria/foto-1.jpg).
           2) Vídeos/Reels: cole o embed oficial do Instagram (blockquote.instagram-media).
              O embed do Instagram NÃO inicia com som automaticamente.
-          3) Ou aponte o bloco para a publicação: <a href="LINK_DO_POST" target="_blank" rel="noopener">.
+          3) Ou aponte a foto para a publicação: <a href="LINK_DO_POST" target="_blank" rel="noopener">.
           Não substitua por imagens de outras empresas.
         -->
         <div class="galeria__grade">
-          <div class="galeria__vazio" role="img" aria-label="Espaço reservado para foto real da Distribuidora Erick">
-            <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 16-5-5-5.5 5.5L8 14l-5 4"/></svg>
-            <span>Foto 1</span>
-            <small>Espaço para imagem real</small>
-          </div>
-          <div class="galeria__vazio galeria__vazio--video" role="img" aria-label="Espaço reservado para vídeo ou reel do Instagram">
-            <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="m17 10 4-2.5v9L17 14"/></svg>
-            <span>Vídeo / Reel</span>
-            <small>Espaço para vídeo do Instagram</small>
-          </div>
-          <div class="galeria__vazio" role="img" aria-label="Espaço reservado para foto de entrega">
-            <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 16-5-5-5.5 5.5L8 14l-5 4"/></svg>
-            <span>Foto 2</span>
-            <small>Espaço para imagem real</small>
-          </div>
-          <div class="galeria__vazio" role="img" aria-label="Espaço reservado para foto dos produtos">
-            <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 16-5-5-5.5 5.5L8 14l-5 4"/></svg>
-            <span>Foto 3</span>
-            <small>Espaço para imagem real</small>
-          </div>
+          <figure class="galeria__item">
+            <img src="assets/galeria-entrega-gas.jpg"
+                 alt="Botijão de gás deixado na porta de uma casa (imagem ilustrativa)"
+                 width="768" height="1376" loading="lazy">
+            <figcaption>Entrega de gás</figcaption>
+          </figure>
+
+          <figure class="galeria__item">
+            <img src="assets/galeria-agua-casa.jpg"
+                 alt="Garrafa de água sobre a bancada da cozinha (imagem ilustrativa)"
+                 width="768" height="1376" loading="lazy">
+            <figcaption>Água para o dia a dia</figcaption>
+          </figure>
+
+          <figure class="galeria__item">
+            <img src="assets/galeria-produtos.jpg"
+                 alt="Botijões de gás e galões de água organizados, prontos para entrega (imagem ilustrativa)"
+                 width="768" height="1376" loading="lazy">
+            <figcaption>Prontos para a entrega</figcaption>
+          </figure>
+
+          <figure class="galeria__item galeria__item--video">
+            <a class="galeria__link" href="https://www.instagram.com/distribuidora__erick" target="_blank" rel="noopener"
+               aria-label="Ver vídeos e reels no Instagram da Distribuidora Erick">
+              <img src="assets/galeria-entrega-rua.jpg"
+                   alt="Entregador carregando um botijão de gás em uma rua residencial (imagem ilustrativa)"
+                   width="768" height="1376" loading="lazy">
+              <span class="galeria__play" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+              </span>
+            </a>
+            <figcaption>Vídeos e Reels</figcaption>
+          </figure>
         </div>
 
         <div class="galeria__acao">
